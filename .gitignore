@@ -1,0 +1,22 @@
+# data and results are never committed (the SICKLE licence does not allow redistribution)
+*.csv
+*.csv.gz
+*.parquet
+*.npy
+*.geojson
+*.zip
+*.tif
+*.pt
+outputs*/
+*_parts/
+parts/
+presto/
+SICKLE/
+sickle_features/
+# environment
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv/
+*.pyc
+.DS_Store
